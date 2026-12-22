@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1119">
+  <meta name="description" content="Поездка по Пятижопску: зимняя аркада на дороге — пенсионеры, Волги, ларьки с шаурмой, монеты, бутылки и ГИБДД. Магазин, гараж, сезоны и рекорды.">
+  <title>Поездка по Пятижопску · зимняя аркада</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="arcade.css">
+</head>
+<body>
+  <div id="app">
+    <canvas id="arcade-scene" aria-label="Зимняя дорога и автомобиль"></canvas>
+    <div id="arcade-vignette" aria-hidden="true"></div>
+
+    <div id="hud" hidden>
+      <div class="hud-card">
+        <div class="hud-main"><strong id="hud-dist">0.00 км</strong><span id="hud-boost"></span></div>
+        <div id="hud-coins" class="hud-line"></div>
+        <div class="hud-row"><span id="hud-hull"></span><span id="hud-stops"></span></div>
+        <div id="hud-msg" class="hud-msg"></div>
+      </div>
+      <div id="hud-standings" class="hud-panel hud-standings" hidden></div>
+    </div>
+
+    <button class="pad" id="L" type="button" aria-label="Влево" hidden>◀</button>
+    <button class="pad" id="R" type="button" aria-label="Вправо" hidden>▶</button>
+    <button id="P" type="button" aria-label="Пауза" hidden>II</button>
+
+    <div class="screen" id="ui" hidden><div class="sign" id="box" role="dialog" aria-modal="true"></div></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <noscript>
+    <div class="noscript">Для запуска игры нужен JavaScript.</div>
+  </noscript>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="vendor/GLTFLoader.js"></script>
+  <script src="vendor/meshopt_decoder.js"></script>
+  <script src="src/config/constants.js"></script>
+  <script src="src/core/math.js"></script>
+  <script src="src/render/materials.js"></script>
+  <script src="src/render/environment.js"></script>
+  <script src="src/arcade/config.js"></script>
+  <script src="src/arcade/vehicles.js"></script>
+  <script src="src/arcade/storage.js"></script>
+  <script src="src/arcade/assets/modelsData.js"></script>
+  <script src="src/arcade/assets/texturesData.js"></script>
+  <script src="src/arcade/modelSpecs.js"></script>
+  <script src="src/arcade/realModels.js"></script>
+  <script src="src/arcade/merge.js"></script>
+  <script src="src/arcade/models.js"></script>
+  <script src="src/net/network.js"></script>
+  <script src="src/arcade/interpolator.js"></script>
+  <script src="src/arcade/sim.js"></script>
+  <script src="src/arcade/multiplayer.js"></script>
+  <script src="src/arcade/view.js"></script>
+  <script src="src/arcade/ui.js"></script>
+  <script src="src/arcade/main.js"></script>
+</body>
+</html>
